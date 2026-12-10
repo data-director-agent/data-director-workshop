@@ -40,14 +40,6 @@ Slides: `npx @marp-team/marp-cli slides/slides.md --pdf` (or `--html`).
 
 **Safety:** never use real research data in the exercises.
 
-## Cite
-
-Please cite using [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this
-repository" button). A DOI is issued on each release via Zenodo.
-
-> Heffer, J., Gyenge, N. G., Mendocilla Sato, E., & Saikia, Q. (2026).
-> *Agentic AI for Research Data Management: workshop materials* (v1.0.0).
-
 ## Licence
 
 - Text, slides, templates, cards and metadata: [CC BY 4.0](LICENSE). Credit the authors and link to this repository.
