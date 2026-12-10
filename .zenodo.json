@@ -3,10 +3,10 @@
   "upload_type": "lesson",
   "description": "<p>Open training materials for a 3-hour hands-on workshop on agentic AI in research data management (RDM), first run by the Data Stewards Network at the University of Sheffield on 24 November 2026. Includes a session plan, five activity sheets that follow the six-phase Data Director data journey (plan ahead, check the rules, choose where to share, get your data ready, deposit, after publication), a facilitator guide, templates, action cards and slides. Participants act as expert evaluators of agentic AI tools, grade claims as correct, plausible but unverifiable, wrong or invented, and decide where a human must stay in control.</p><p>Audience: data stewards, digital research technical professionals and researchers. No coding required. Licence: CC BY 4.0.</p>",
   "creators": [
-    {"name": "Heffer, Joe", "affiliation": "University of Sheffield"},
-    {"name": "Gyenge, Norbert G"},
-    {"name": "Mendocilla Sato, Ethel"},
-    {"name": "Saikia, Qwin"}
+    {"name": "Heffer, Joe", "affiliation": "University of Sheffield", "orcid": "0000-0001-8733-1117"},
+    {"name": "Gyenge, Norbert G", "affiliation": "University of Sheffield", "orcid": "0000-0003-0464-1537"},
+    {"name": "Mendocilla Sato, Ethel", "affiliation": "University of Zurich", "orcid": "0000-0003-0339-3535"},
+    {"name": "Saikia, Qwin", "affiliation": "University of Sheffield"}
   ],
   "license": "cc-by-4.0",
   "version": "0.1.0",
