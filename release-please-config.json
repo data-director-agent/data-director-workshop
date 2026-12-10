@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "packages": {
+    ".": {
+      "release-type": "simple",
+      "package-name": "data-director-workshop",
+      "changelog-path": "CHANGELOG.md",
+      "include-v-in-tag": true,
+      "extra-files": [
+        "CITATION.cff",
+        {"type": "json", "path": ".zenodo.json", "jsonpath": "$.version"},
+        {"type": "json", "path": "metadata/training-material.jsonld", "jsonpath": "$.version"}
+      ]
+    }
+  }
+}

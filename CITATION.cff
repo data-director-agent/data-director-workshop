@@ -25,7 +25,7 @@ authors:
     given-names: Qwin
     affiliation: "University of Sheffield"
 license: CC-BY-4.0
-version: 0.1.0
+version: 0.1.0 # x-release-please-version
 date-released: 2026-12-10
 repository-code: "https://github.com/data-director-agent/data-director-workshop"
 url: "https://github.com/data-director-agent/data-director-workshop"
