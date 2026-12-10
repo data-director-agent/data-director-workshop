@@ -3,7 +3,7 @@ message: "If you use or adapt these workshop materials, please cite them as belo
 type: dataset
 title: "Agentic AI for Research Data Management: workshop materials"
 abstract: >-
-  Open training materials for a 3-hour hands-on workshop on agentic AI in
+  Open training materials for a one-day hands-on workshop on agentic AI in
   research data management (RDM): session plan, five activity sheets following
   the six-phase Data Director data journey, facilitator guide, templates,
   action cards and slides. Participants evaluate an agentic AI assistant on
@@ -25,7 +25,7 @@ authors:
     given-names: Qwin
     affiliation: "University of Sheffield"
 license: CC-BY-4.0
-version: 1.0.0
+version: 0.1.0
 date-released: 2026-12-10
 repository-code: "https://github.com/data-director-agent/data-director-workshop"
 url: "https://github.com/data-director-agent/data-director-workshop"
