@@ -37,6 +37,7 @@ Slides are plain Markdown for Marp; export with `npx @marp-team/marp-cli slides.
 
 A community of data stewards and research data professionals.
 
+- <https://n8cir.org.uk/our-networks/data-stewards-network/>
 - <https://sheffield.ac.uk/library/research-data-management/data-steward-network>
 - <https://sites.google.com/sheffield.ac.uk/data-stewards-network/home>
 

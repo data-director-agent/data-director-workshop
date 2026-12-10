@@ -9,16 +9,21 @@ abstract: >-
   action cards and slides. Participants evaluate an agentic AI assistant on
   realistic data stewardship tasks and judge where a human must stay in control.
 authors:
-  # TODO: add `orcid: "https://orcid.org/0000-0000-0000-0000"` for each author.
   - family-names: Heffer
     given-names: Joe
     affiliation: "University of Sheffield"
+    orcid: "https://orcid.org/0000-0001-8733-1117"
   - family-names: Gyenge
     given-names: Norbert G
+    orcid: https://orcid.org/0000-0003-0464-1537
+    affiliation: "University of Sheffield"
   - family-names: Mendocilla Sato
     given-names: Ethel
+    orcid: https://orcid.org/0000-0003-0339-3535
+    affiliation: "University of Zurich"
   - family-names: Saikia
     given-names: Qwin
+    affiliation: "University of Sheffield"
 license: CC-BY-4.0
 version: 1.0.0
 date-released: 2026-12-10
