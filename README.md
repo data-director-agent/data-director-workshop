@@ -1,5 +1,7 @@
 # Agentic AI for Research Data Management: workshop materials
 
+[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.25061144.svg)](https://doi.org/10.5281/zenodo.25061144)
+
 Open materials for a 3-hour hands-on workshop on agentic AI in research data
 management (RDM), first run by the [Data Stewards Network](https://sheffield.ac.uk/library/research-data-management/data-steward-network)
 at the University of Sheffield on 24 November 2026.
