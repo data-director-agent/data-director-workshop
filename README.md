@@ -9,10 +9,9 @@ on realistic data stewardship tasks, judge each output as an experienced
 practitioner, and decide where a human must stay in control.
 
 - **Audience:** data stewards, digital research technical professionals, researchers
-- **Length:** 3 hours, about 25 people, in-person or hybrid
+- **Length:** One day, about 25 people, in-person or hybrid
 - **Prerequisites:** none (no coding)
 - **Language:** English
-- **Version:** 1.0.0
 
 ## What's here
 
