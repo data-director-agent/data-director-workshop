@@ -1,0 +1,32 @@
+name: Error or problem in the materials
+description: Report a mistake, broken link, unclear instruction or inconsistency
+labels: ["bug"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Where is the problem?
+      description: File path, slide number or activity name.
+      placeholder: docs/activities/..., slides/slides.md slide 12
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Describe the error, broken link or confusing instruction.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested fix
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Did you hit this while running the workshop (in-person or hybrid)? Anything else we should know?
+    validations:
+      required: false
