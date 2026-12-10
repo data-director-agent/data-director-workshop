@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use or adapt these workshop materials, please cite them as below."
+type: dataset
+title: "Agentic AI for Research Data Management: workshop materials"
+abstract: >-
+  Open training materials for a 3-hour hands-on workshop on agentic AI in
+  research data management (RDM): session plan, five activity sheets following
+  the six-phase Data Director data journey, facilitator guide, templates,
+  action cards and slides. Participants evaluate an agentic AI assistant on
+  realistic data stewardship tasks and judge where a human must stay in control.
+authors:
+  # TODO: add `orcid: "https://orcid.org/0000-0000-0000-0000"` for each author.
+  - family-names: Heffer
+    given-names: Joe
+    affiliation: "University of Sheffield"
+  - family-names: Gyenge
+    given-names: Norbert G
+  - family-names: Mendocilla Sato
+    given-names: Ethel
+  - family-names: Saikia
+    given-names: Qwin
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-10
+repository-code: "https://github.com/data-director-agent/data-director-workshop"
+url: "https://github.com/data-director-agent/data-director-workshop"
+keywords:
+  - research data management
+  - agentic AI
+  - FAIR principles
+  - data stewardship
+  - training materials
+  - workshop
+references:
+  - type: report
+    title: "Data Director Agentic AI Blueprint"
+    authors:
+      - name: "Research Data Alliance working group"
+    doi: 10.15497/RDA00157
+    year: 2026

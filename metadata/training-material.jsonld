@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "LearningResource",
+    "Course"
+  ],
+  "@id": "https://github.com/data-director-agent/data-director-workshop",
+  "name": "Agentic AI for Research Data Management: workshop materials",
+  "description": "Open materials for a 3-hour hands-on workshop on agentic AI in research data management, following the six-phase Data Director data journey.",
+  "url": "https://github.com/data-director-agent/data-director-workshop",
+  "version": "1.0.0",
+  "datePublished": "2026-12-10",
+  "inLanguage": "en-GB",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+    "workshop",
+    "lesson plan",
+    "exercise"
+  ],
+  "educationalLevel": "Intermediate",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Data stewards, digital research technical professionals and researchers"
+  },
+  "teaches": [
+    "Evaluating AI-generated research data management outputs",
+    "Identifying decisions that require human oversight in agentic AI workflows",
+    "Applying the FAIR principles in data preparation and deposit"
+  ],
+  "timeRequired": "PT3H",
+  "keywords": [
+    "research data management",
+    "agentic AI",
+    "FAIR principles",
+    "data stewardship"
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "name": "Research data management"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "FAIR data principles"
+    }
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Joe Heffer",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "University of Sheffield",
+        "identifier": "https://ror.org/05krs5044"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Norbert G Gyenge"
+    },
+    {
+      "@type": "Person",
+      "name": "Ethel Mendocilla Sato"
+    },
+    {
+      "@type": "Person",
+      "name": "Qwin Saikia"
+    }
+  ],
+  "isBasedOn": [
+    {
+      "@type": "CreativeWork",
+      "name": "Data Director Agentic AI Blueprint",
+      "url": "https://doi.org/10.15497/RDA00157"
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "Course",
+      "name": "Workshop run 2026-11-24",
+      "courseCode": "DSN-AI-RDM",
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "blended",
+        "startDate": "2026-11-24",
+        "location": {
+          "@type": "Place",
+          "name": "University of Sheffield"
+        }
+      }
+    }
+  ]
+}
