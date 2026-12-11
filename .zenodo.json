@@ -9,12 +9,34 @@
     {"name": "Saikia, Qwin", "affiliation": "University of Sheffield", "orcid": "0009-0000-0138-4550"}
   ],
   "license": "cc-by-4.0",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "language": "eng",
-  "keywords": ["research data management", "agentic AI", "FAIR principles", "data stewardship", "training materials", "workshop", "open educational resources"],
+  "keywords": [
+    "research data management",
+    "agentic AI",
+    "FAIR principles",
+    "data stewardship",
+    "training materials",
+    "workshop",
+    "open educational resources"
+  ],
   "related_identifiers": [
-    {"identifier": "10.15497/RDA00157", "relation": "isSupplementTo", "resource_type": "publication-other", "scheme": "doi"},
-    {"identifier": "https://github.com/data-director-agent/sample-data", "relation": "references", "resource_type": "dataset", "scheme": "url"},
-    {"identifier": "https://github.com/data-director-agent/data-director-workshop", "relation": "isDerivedFrom", "scheme": "url"}
+    {
+      "identifier": "10.15497/RDA00157",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/data-director-agent/sample-data",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/data-director-agent/data-director-workshop",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
   ]
 }
