@@ -53,6 +53,10 @@ Slides: `npx @marp-team/marp-cli slides/slides.md --pdf` (or `--html`).
 - [Global Community Consultation on Agentic AI (RDA)](https://doi.org/10.15497/RDA00151)
 - [Ten simple rules for making training materials FAIR](https://doi.org/10.1371/journal.pcbi.1007854), which guided how this package is described and licensed
 
+## AI usage declaration
+
+This repository was prepared with the assistance of generative AI (Claude Code, Anthropic; model Claude Sonnet 5.5, with earlier drafting by other Claude models; used 2026). AI assisted with drafting and editing text, slides and repository files. All output was reviewed and validated by the human authors, who remain accountable for the content. No research data, personal data or synthetic data were provided to or produced by the tool. Prompt texts were not systematically recorded. This declaration follows the University of Sheffield's principles for using GenAI in research and innovation.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Issues and pull requests are welcome.
