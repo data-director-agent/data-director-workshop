@@ -23,6 +23,7 @@ authors:
     affiliation: "University of Zurich"
   - family-names: Saikia
     given-names: Qwin
+    orcid: https://orcid.org/0009-0000-0138-4550
     affiliation: "University of Sheffield"
 license: CC-BY-4.0
 version: 0.2.0 # x-release-please-version
